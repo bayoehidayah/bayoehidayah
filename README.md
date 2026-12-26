@@ -23,15 +23,6 @@ I’ve worked on payment integrations, KYC and onboarding workflows, internal to
 
 My goal is to build impactful products that provide reliable services and better user experiences.
 
-## 🌐 Socials
-
-<p>
-  <a href="https://www.linkedin.com/in/bayoehidayah/">
-    <img src="https://img.shields.io/badge/LinkedIn-Bayu%20Hidayah%20Melandy-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  <a href="https://github.com/">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
 ## 💻 Tech Stack
 
 ### Backend Development
