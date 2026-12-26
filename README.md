@@ -82,8 +82,10 @@ My goal is to build impactful products that provide reliable services and better
 <div align="center">
 
 <!-- Replace YOUR_GITHUB_USERNAME with your GitHub username -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bayoehidayah&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bayoehidayah&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+<!-- https://github-readme-stats.vercel.app/api?username=bayoehidayah&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github -->
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=bayoehidayah&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+<!-- https://github-readme-stats.vercel.app/api/top-langs/?username=bayoehidayah&layout=compact&theme=github_dark&hide_border=true -->
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bayoehidayah&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=bayoehidayah&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
