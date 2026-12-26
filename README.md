@@ -40,6 +40,7 @@ My goal is to build impactful products that provide reliable services and better
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-019639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
 
 ### Frontend & Mobile
